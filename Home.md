@@ -22,7 +22,7 @@ Approximation of what would occur if no Abstract Rendering specific techniques w
 
  [[images/DotPopulationMinalpha.png]]
 
-*arl: (seq (toCount) (interpolate (color white) (color red) (color clear) 0.0 255.0))*
+*arl: (seq (toCount) (interpolate (color white) (color red) (color clear) 1.0 255.0))*
 
 #### Clipwarn analysis 
 Uses Abstract Rendering to determine where over saturation (black)
