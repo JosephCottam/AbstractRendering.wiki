@@ -30,6 +30,6 @@ Uses Abstract Rendering to determine where over saturation (black)
 
  [[images/DotPopulationClipwarn.png]]
  
-*arl:(seq (toCount) (clipwarn (interpolate (color white) (color red) (color clear) 0.0 255.0)))*
+*arl:(seq (toCount) (clipwarn (interpolate (color white) (color red) (color clear) 1.0 255.0)))*
 
 
